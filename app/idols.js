@@ -1619,4 +1619,24 @@ export const idolDb = [
     "rarity": "SSR",
     "image": "/idols/162.png"
   },
+  {
+    "id": "雨夜_燕_乖轟",
+    "name": "乖轟 雨夜燕",
+    "short": "乖轟燕",
+    "character": "雨夜燕",
+    "title": "乖轟",
+    "plan": "センス",
+    "rarity": "SSR",
+    "image": "/idols/163.png"
+  },
+  {
+    "id": "有村_麻央_乖轟",
+    "name": "乖轟 有村麻央",
+    "short": "乖轟麻央",
+    "character": "有村麻央",
+    "title": "乖轟",
+    "plan": "アノマリー",
+    "rarity": "SSR",
+    "image": "/idols/164.png"
+  },
 ];
