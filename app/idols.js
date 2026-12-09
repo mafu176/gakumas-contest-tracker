@@ -1639,4 +1639,24 @@ export const idolDb = [
     "rarity": "SSR",
     "image": "/idols/164.png"
   },
+  {
+    "id": "姫崎_莉波_標",
+    "name": "標 姫崎莉波",
+    "short": "標莉波",
+    "character": "姫崎莉波",
+    "title": "標",
+    "plan": "センス",
+    "rarity": "SSR",
+    "image": "/idols/165.png"
+  },
+  {
+    "id": "月村_手毬_標",
+    "name": "標 月村手毬",
+    "short": "標手毬",
+    "character": "月村手毬",
+    "title": "標",
+    "plan": "センス",
+    "rarity": "SSR",
+    "image": "/idols/166.png"
+  },
 ];
