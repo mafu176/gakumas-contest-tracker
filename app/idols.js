@@ -1667,6 +1667,6 @@ export const idolDb = [
     "title": "海奏ララバイ",
     "plan": "ロジック",
     "rarity": "SSR",
-    "image": "/idols/167.png"
+    "image": "/idols/167-lullaby.jpg"
   },
 ];
