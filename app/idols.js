@@ -1659,4 +1659,14 @@ export const idolDb = [
     "rarity": "SSR",
     "image": "/idols/166.png"
   },
+  {
+    "id": "秦谷_美鈴_海奏ララバイ",
+    "name": "海奏ララバイ 秦谷美鈴",
+    "short": "海奏ララバイ美鈴",
+    "character": "秦谷美鈴",
+    "title": "海奏ララバイ",
+    "plan": "ロジック",
+    "rarity": "SSR",
+    "image": "/idols/167.png"
+  },
 ];
